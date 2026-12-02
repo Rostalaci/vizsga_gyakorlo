@@ -1,1 +1,0 @@
-# vizsga_gyakorlo
